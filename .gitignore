@@ -1,0 +1,43 @@
+# Terraform state and sensitive files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.auto.tfvars
+tfplan
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Local .env files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python (scripts)
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+*.pem
+*.key
+kubeconfig
+kubeconfig-*

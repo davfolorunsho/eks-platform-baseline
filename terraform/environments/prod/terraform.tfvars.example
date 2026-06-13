@@ -1,0 +1,19 @@
+# Copy this file to terraform.tfvars and fill in your values
+# DO NOT commit terraform.tfvars to source control — add it to .gitignore
+
+aws_region   = "eu-west-1"
+project_name = "myplatform"
+cost_center  = "engineering"
+
+cluster_name       = "myplatform-prod"
+kubernetes_version = "1.30"
+
+vpc_cidr             = "10.0.0.0/16"
+availability_zones   = ["eu-west-1a", "eu-west-1b", "eu-west-1c"]
+private_subnet_cidrs = ["10.0.0.0/20", "10.0.16.0/20", "10.0.32.0/20"]
+public_subnet_cidrs  = ["10.0.128.0/24", "10.0.129.0/24", "10.0.130.0/24"]
+
+# Sensitive values — source from AWS Secrets Manager or environment variables
+# export TF_VAR_datadog_api_key=$(aws secretsmanager get-secret-value ...)
+# datadog_api_key = ""
+# datadog_app_key = ""
